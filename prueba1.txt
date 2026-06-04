@@ -1,0 +1,10 @@
+INICIO
+ENTERO contador = 0
+MIENTRAS ( contador <= 10 ) HACER
+    SI ( contador % 2 == 0 ) ENTONCES
+        IMPRIMIR ( "Es par" )
+    SINO
+        IMPRIMIR ( "Es impar" )
+    FINSI
+FINMIENTRAS
+FIN

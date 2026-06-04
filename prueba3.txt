@@ -1,0 +1,7 @@
+INICIO
+IDinvalido123A
+val1 = 2
+val2 = val1 * 3
+IMPRIMIR ( "El valor es: " )
+IMPRIMIR ( val2 )
+FIN

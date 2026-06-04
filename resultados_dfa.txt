@@ -1,0 +1,102 @@
+╔═════════════════════════════════════════════════════╗
+║  Análisis de: prueba1.txt                           ║
+╚═════════════════════════════════════════════════════╝
+N° LÍNEA   │ TOKEN                │ LEXEMA
+───────────────────────────────────────────────────────
+1          │ PR_INICIO            │ INICIO
+2          │ PR_ENTERO            │ ENTERO
+2          │ ID                   │ contador
+2          │ OP_ASG               │ =
+2          │ NUM                  │ 0
+3          │ PR_MIE               │ MIENTRAS
+3          │ PAR_APR              │ (
+3          │ ID                   │ contador
+3          │ OP_RLC               │ <=
+3          │ NUM                  │ 10
+3          │ PAR_CRR              │ )
+3          │ PR_HACER             │ HACER
+4          │ PR_SI                │ S
+4          │ DESCONOCIDO          │ I
+4          │ PAR_APR              │ (
+4          │ ID                   │ contador
+4          │ OP_ART               │ %
+4          │ NUM                  │ 2
+4          │ OP_RLC               │ ==
+4          │ NUM                  │ 0
+4          │ PAR_CRR              │ )
+4          │ PR_ENTONCES          │ ENTONCES
+5          │ PR_PRS               │ IMPRIMIR
+5          │ PAR_APR              │ (
+5          │ CADENA               │ "Es par"
+5          │ PAR_CRR              │ )
+6          │ PR_SINO              │ SINO
+7          │ PR_PRS               │ IMPRIMIR
+7          │ PAR_APR              │ (
+7          │ CADENA               │ "Es impar"
+7          │ PAR_CRR              │ )
+8          │ PR_FNS               │ FINSI
+9          │ PR_MIE               │ FINMIENTRAS
+10         │ PR_FIN               │ FIN
+
+
+╔═════════════════════════════════════════════════════╗
+║  Análisis de: prueba2.txt                           ║
+╚═════════════════════════════════════════════════════╝
+N° LÍNEA   │ TOKEN                │ LEXEMA
+───────────────────────────────────────────────────────
+1          │ PR_INICIO            │ INICIO
+2          │ PR_DECIMAL           │ DECIMAL
+2          │ ID                   │ var1
+2          │ OP_ASG               │ =
+2          │ NUM                  │ -5.5
+3          │ PR_ENTERO            │ ENTERO
+3          │ ID                   │ var2
+3          │ OP_ASG               │ =
+3          │ NUM                  │ 10
+4          │ PR_SI                │ S
+4          │ DESCONOCIDO          │ I
+4          │ PAR_APR              │ (
+4          │ ID                   │ var1
+4          │ OP_RLC               │ <=
+4          │ ID                   │ var2
+4          │ OP_LOG               │ &&
+4          │ OP_LOG               │ !
+4          │ NUM                  │ 0
+4          │ PAR_CRR              │ )
+4          │ PR_ENTONCES          │ ENTONCES
+5          │ ID                   │ var1
+5          │ OP_ASG               │ +=
+5          │ NUM                  │ 1
+6          │ PR_FNS               │ FINSI
+7          │ PR_FIN               │ FIN
+
+
+╔═════════════════════════════════════════════════════╗
+║  Análisis de: prueba3.txt                           ║
+╚═════════════════════════════════════════════════════╝
+N° LÍNEA   │ TOKEN                │ LEXEMA
+───────────────────────────────────────────────────────
+1          │ PR_INICIO            │ INICIO
+2          │ DESCONOCIDO          │ I
+2          │ DESCONOCIDO          │ D
+2          │ ID                   │ invalido123
+2          │ DESCONOCIDO          │ A
+3          │ ID                   │ val1
+3          │ OP_ASG               │ =
+3          │ NUM                  │ 2
+4          │ ID                   │ val2
+4          │ OP_ASG               │ =
+4          │ ID                   │ val1
+4          │ OP_ART               │ *
+4          │ NUM                  │ 3
+5          │ PR_PRS               │ IMPRIMIR
+5          │ PAR_APR              │ (
+5          │ CADENA               │ "El valor es: "
+5          │ PAR_CRR              │ )
+6          │ PR_PRS               │ IMPRIMIR
+6          │ PAR_APR              │ (
+6          │ ID                   │ val2
+6          │ PAR_CRR              │ )
+7          │ PR_FIN               │ FIN
+
+
